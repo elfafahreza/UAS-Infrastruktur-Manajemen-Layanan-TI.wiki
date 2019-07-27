@@ -17,7 +17,7 @@ Kedepannya aplikasi Go UM akan terus berkembang, pastinya akan ada banyak fitur 
 
 **Cara Pencapaian Target**
 
-Layanan aplikasi Go UM harus mengembangkan rancangan aplikasi misalnya saja penambahan fitur pembayaran secara online karena di aplikasi ini belum menyadiakan fitur pembayaran secara online melainkan pembayaran langsung kepada pihak penjual secara konvensional. 
+Layanan aplikasi Go UM harus mengembangkan rancangan aplikasi misalnya saja penambahan fitur pembayaran secara online karena di aplikasi ini belum menyadiakan fitur pembayaran secara online melainkan pembayaran langsung kepada pihak penjual secara konvensional. Dikarenakan layanan aplikasi mobile Go Um ini tergolong baru maka perlu dilakukan pengenalan kepada masyarakat agar aplikasi ini lebih dikenal dan diketahui oleh masyarakat, cara nya dengan dilakukannya promosi dengan menggunakan media sosial, atau memposting link ke artikel yang menjelaskan aplikasi. Promosi juga daat dilakukan dengan cara menjalin kerjasama dengan akun media sosial yang memiliki followers banyak.
 
 **Evaluasi**
 
@@ -25,4 +25,5 @@ Go UM juga harus terus mengikuti perkembangan teknologi guna memenuhi kebutuhan 
 
 **Menjaga Momentum**
 
+Layanan pada aplikasi mobile Go UM harus dijaga tingkat keberhasilannya secara konsisten. Jangan sampai pelayanan yang ada di aplikasi Go UM berubah ubah, kualitas pelayanan nya harus selalu stabil dan terus berkembang bukannya malah menurun agar pengguna selalu puas dengan pelayanan aplikasi mobile Go UM ini. Makadari itu perlu dilakukannya evaluasi sitem agar dapat diketahui apa saja yang dapat di perbaiki, dikembangkan maupun ditambahkan.
 
